@@ -1,6 +1,6 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from arrows Alpha M08 (16 W1VHS36H.80-34-2-2-1-5 64c964-a8f54).
-## variant: RETJP
+## are from motorola edge 60 pro (17 A171VVH.36-23 952b00-132de).
+## variant: RETAIL
 
 # AEE
 vendor/lib64/libaedv.so
@@ -332,8 +332,10 @@ vendor/lib64/vendor.mediatek.hardware.neuropilot.agent@1.0.so
 vendor/lib64/vendor.mediatek.hardware.neuropilot.agent@1.1.so
 vendor/lib64/vendor.mediatek.hardware.neuropilot.agent@1.2.so
 
+# Media - from W1VHS36H.80-34-2-2-1-5
+system/lib64/libstagefright_bufferqueue_helper.so:vendor/lib64/libstagefright_bufferqueue_helper-v34.so;FIX_SONAME|682b69e846465506c4223351ba9723544aed7705|109f615f3a59e63ef60c9486916cafd4a08220ee
+
 # Media
-system/lib64/libstagefright_bufferqueue_helper.so:vendor/lib64/libstagefright_bufferqueue_helper-v35.so;FIX_SONAME
 vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b
 vendor/bin/mt6897/jpegtool;SYMLINK=vendor/bin/jpegtool
 vendor/etc/init/android.hardware.media.c2@1.2-mediatek-64b.rc
