@@ -1,6 +1,6 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from arrows Alpha M08 (16 W1VHS36H.80-34-2-2-1-5 64c964-a8f54).
-## variant: RETJP
+## are from motorola edge 60 pro (16 W1VVS36H.7-108-8-8 856a5e-59f4b).
+## variant: RETAIL
 
 # AEE
 vendor/lib64/libaedv.so
