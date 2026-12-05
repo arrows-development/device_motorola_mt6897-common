@@ -1,14 +1,9 @@
-# Esim
-masterclear.allow_retain_esim_profiles_after_fdr=true
-
-# Bluetooth
-bluetooth.device_id.vendor_id=0x0046
-bluetooth.device.class_of_device=90,2,12
-
 # Camera
-persist.vendor.camera.privapp.list=org.lineageos.aperture,com.motorola.camera3
-vendor.camera.aux.packagelist=org.lineageos.aperture,com.motorola.camera3
+ro.com.google.lens.oem_camera_package=com.motorola.camera5
 
-# Skia tracing
-debug.hwui.skia_tracing_enabled=false
-debug.hwui.skia_use_perfetto_track_events=false
+# e-SIM
+masterclear.allow_retain_esim_profiles_after_fdr=1
+
+# Motorola
+ro.mot.product_wave=2023.3
+ro.mot.build.customerid=global

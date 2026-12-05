@@ -1,7 +1,6 @@
-allow init sysfs_power_supply:file { setattr };
 r_dir_file(init, sysfs_batteryinfo)
-set_prop(init, system_mot_radio_prop)
+allow init sysfs_power_supply:file { setattr };
+get_prop(init, vendor_mot_prop)
 set_prop(init, vendor_mot_prop)
-
-# Product persist mounting
-allow init mnt_product_file:dir mounton;
+get_prop(init, system_mot_radio_prop)
+set_prop(init, system_mot_radio_prop)
