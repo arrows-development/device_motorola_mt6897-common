@@ -1,1 +1,0 @@
-allow fsck sysfs_power_supply:dir search;
