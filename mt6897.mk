@@ -195,6 +195,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(COMMON_PATH)/configs/media,$(TARGET_COPY_OUT_VENDOR)/etc)
 
+# Motorola framework
+$(call inherit-product, $(COMMON_PATH)/moto-fwk/moto-fwk.mk)
+
 # Overlays
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
